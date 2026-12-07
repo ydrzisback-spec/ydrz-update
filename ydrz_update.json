@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "NOVA VERSÃO 1.2",
-  "apkUrl": "https:\/\/github.com\/ydrzisback-spec\/ydrz-update\/releases\/download\/v12-1796647797\/YDRZ-System-NOVA.VERSAO.1.2.apk",
+  "versionCode": 24,
+  "versionName": "24",
+  "apkUrl": "https:\/\/github.com\/ydrzisback-spec\/ydrz-update\/releases\/download\/v24-1796648161\/YDRZ-System-24.apk",
   "notes": "Sistema de instalação de data pelo armazenamento externo atualizada.",
   "force": true,
   "notifId": 1796645977,
